@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Galería de Instituto Expresa.">
+  <title>Galería | Instituto Expresa</title>
+  <link rel="stylesheet" href="./estilos.css">
+  <script src="./recorrido.js" defer></script>
+</head>
+<body>
+  <main class="sitio galeria">
+    <h1 class="solo-lectores">Galería de Instituto Expresa</h1>
+    <section class="escena" aria-label="Video de la galería">
+      <video class="video" id="video-galeria" width="1920" height="1080" poster="./assets/tocadiscos.webp" preload="none" controls playsinline loop muted aria-label="Animación de un tocadiscos">
+        <source src="./assets/tocadiscos.mp4" type="video/mp4">
+        Tu navegador no puede reproducir este video.
+      </video>
+      <button class="reproduccion" type="button" aria-controls="video-galeria" hidden>
+        <span class="reproduccion-etiqueta">Reproducir video</span>
+      </button>
+      <picture class="astronauta">
+        <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/astronauta-animado.webp">
+        <img src="./assets/astronauta.webp" width="583" height="872" alt="">
+      </picture>
+      <nav class="navegacion navegacion-galeria" aria-label="Principal">
+        <a href="./index.html#inicio">Inicio</a>
+        <a href="./index.html#productos">Productos</a>
+        <a href="./index.html#servicios">Servicios</a>
+        <a href="./index.html#contacto">Contactos</a>
+      </nav>
+      <a class="boton boton-rojo volver-galeria" href="./index.html#inicio">Regresar a inicio</a>
+      <p class="estado-video" role="status" hidden>El video no se pudo reproducir.</p>
+    </section>
+  </main>
+</body>
+</html>

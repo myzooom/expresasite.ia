@@ -1,0 +1,336 @@
+:root {
+  color-scheme: light;
+  --texto: #666;
+  --rojo: #ff0d0d;
+  --verde: #4de618;
+  --cuerpo: clamp(1.125rem, 2.43vw, 2.1875rem);
+  --boton: clamp(1.0625rem, 2.83vw, 2.5625rem);
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--texto);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible {
+  outline: 3px solid #236be8;
+  outline-offset: 4px;
+}
+
+[hidden] { display: none !important; }
+[id][tabindex="-1"] { scroll-margin-top: 1rem; }
+
+.sitio { width: min(100%, 1440px); margin-inline: auto; }
+.solo-lectores, .saltar:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.saltar:focus {
+  position: absolute;
+  z-index: 5;
+  margin: .75rem;
+  padding: .75rem;
+  background: #fff;
+  color: #222;
+}
+
+.navegacion {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  column-gap: clamp(.85rem, 2.5vw, 2.25rem);
+  border-bottom: 1px solid #999;
+  font-size: var(--cuerpo);
+  font-weight: 600;
+}
+
+.navegacion a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-block: .24em;
+  text-decoration: none;
+}
+
+.navegacion a:hover { text-decoration: underline; text-underline-offset: .17em; }
+
+.cabecera {
+  padding-top: 4%;
+  margin-left: 10.3%;
+  margin-right: 5.8%;
+}
+
+.texto {
+  display: grid;
+  gap: 1.27em;
+  font-size: var(--cuerpo);
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.34;
+}
+
+.texto > * { margin: 0; }
+.texto h1, .texto h2, .texto p { margin-block: 0; font-size: inherit; }
+.texto h1, .texto h2 { font-weight: inherit; }
+
+.introduccion {
+  display: grid;
+  grid-template-columns: 47.8% 52.2%;
+  padding-left: 3.4%;
+  margin-top: 4.2%;
+  overflow: hidden;
+}
+
+#inicio { scroll-margin-top: 15vw; }
+.introduccion .texto { padding-right: 2.1%; }
+
+.circulo {
+  width: 108.6%;
+  aspect-ratio: 794 / 786;
+  align-self: start;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #b90707;
+}
+
+.circulo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+}
+
+.portafolio {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 3%;
+  margin: 7% 8.7% 0 10.2%;
+}
+
+.cartel-amarillo, .cartel-azul { width: 100%; height: auto; }
+.portafolio-contenido { display: grid; align-content: start; gap: clamp(1rem, 3.5vw, 3.15rem); }
+.enlaces-diplomado a { text-underline-offset: .14em; }
+.enlaces-diplomado a:hover { color: #a80000; }
+
+.boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: .65em .8em;
+  border-radius: .78em;
+  font-weight: 700;
+  font-size: var(--boton);
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: background-color .18s ease;
+}
+
+.boton-rojo { color: #fff; background: var(--rojo); }
+.boton-rojo:hover { background: #c40000; }
+
+.servicios {
+  display: grid;
+  grid-template-columns: 39.1% 59.5%;
+  gap: 1.4%;
+  align-items: center;
+  margin: 10.4% 8.7% 0 3.4%;
+}
+
+.servicios .boton { grid-row: 1; grid-column: 1; width: 100%; }
+.cartel-azul { grid-column: 2; grid-row: 1; }
+
+.contacto {
+  min-height: clamp(255px, 59.7vw, 860px);
+  padding-top: 13%;
+  padding-left: 26.5%;
+}
+
+.boton-whatsapp {
+  width: 44.1%;
+  font-size: clamp(1.125rem, 3.8vw, 3.4375rem);
+  background: var(--verde);
+  color: #15370e;
+}
+.boton-whatsapp:hover { background: #66f633; }
+
+.pie {
+  width: 100%;
+  aspect-ratio: 1440 / 658;
+  overflow: hidden;
+  background: #000;
+}
+
+.pie img {
+  width: 147%;
+  height: auto;
+  max-width: none;
+  margin-left: -23.5%;
+}
+
+.galeria { min-height: min(138.88vw, 2000px); }
+
+.escena {
+  position: relative;
+  isolation: isolate;
+  aspect-ratio: 1440 / 1075;
+  background: #110b08 url("./assets/tocadiscos.webp") 38% top / auto 100% no-repeat;
+  overflow: hidden;
+}
+
+.video {
+  position: absolute;
+  inset: 0 auto 0 -12.5%;
+  width: 132.71%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.astronauta {
+  position: absolute;
+  top: 15.25%;
+  left: 57.5%;
+  width: 40.5%;
+  pointer-events: none;
+}
+
+.astronauta img { width: 100%; height: auto; }
+
+.navegacion-galeria {
+  position: absolute;
+  z-index: 2;
+  top: 2.4%;
+  left: 15%;
+  right: 1.2%;
+  color: #fff;
+  border-color: #ffffff80;
+  text-shadow: 0 1px 4px #000, 0 1px 12px #000;
+}
+
+.volver-galeria {
+  position: absolute;
+  z-index: 2;
+  top: 72%;
+  left: 14.6%;
+  width: 39.3%;
+}
+
+.reproduccion {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+  color: #fff;
+  font: 600 1rem "Segoe UI", Arial, sans-serif;
+}
+
+.reproduccion:focus-visible { outline-offset: -5px; z-index: 1; }
+
+.reproduccion-etiqueta {
+  position: absolute;
+  top: 14%;
+  left: 3.4%;
+  padding: .6em .85em;
+  background: #000c;
+  border: 1px solid #ffffff70;
+  border-radius: .4rem;
+}
+
+.estado-video {
+  position: absolute;
+  z-index: 2;
+  bottom: 3%;
+  right: 3.4%;
+  margin: 0;
+  padding: .6em .85em;
+  color: #fff;
+  background: #000;
+  border-radius: .4rem;
+  pointer-events: none;
+}
+
+@media (max-width: 980px) {
+  .boton-rojo { background: #dd0808; }
+}
+
+@media (max-width: 720px) {
+  .navegacion {
+    justify-content: center;
+    column-gap: clamp(.45rem, 2.4vw, .85rem);
+    font-size: clamp(.875rem, 3.8vw, 1.125rem);
+  }
+
+  .cabecera { margin-inline: 5%; padding-top: .35rem; }
+
+  .introduccion {
+    grid-template-columns: 1fr;
+    gap: 1.6rem;
+    padding: 0;
+    margin: 1.6rem 5% 0;
+    overflow: visible;
+  }
+
+  #inicio { scroll-margin-top: 7rem; }
+  .introduccion .texto { padding-right: 0; }
+  .texto h1 { font-size: 1.48rem; font-weight: 700; }
+  .circulo { width: min(100%, 28rem); justify-self: center; }
+
+  .portafolio {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin: 3rem 5% 0;
+  }
+
+  .cartel-amarillo, .cartel-azul {
+    width: min(100%, 28rem);
+    justify-self: center;
+  }
+
+  .servicios {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin: 3rem 5% 0;
+  }
+
+  .servicios .boton, .servicios .cartel-azul { grid-area: auto; }
+  .contacto { min-height: 0; padding: 3rem 5% 4rem; text-align: center; }
+  .boton-whatsapp { width: min(100%, 16rem); }
+  .pie { min-height: 9.5rem; }
+  .pie img { height: 100%; object-fit: cover; object-position: center top; }
+
+  .galeria { min-height: 100svh; }
+
+  .escena { aspect-ratio: auto; min-height: max(480px, min(88svh, 780px)); }
+  .video { width: 100%; left: 0; object-position: 42% center; }
+  .navegacion-galeria { top: 0; left: 5%; right: 5%; }
+  .astronauta { top: 12%; left: auto; right: 3%; width: min(66%, 270px); }
+  .volver-galeria { top: auto; bottom: 13%; left: 5%; width: auto; }
+  .reproduccion-etiqueta { top: auto; bottom: 3%; left: 5%; }
+  .estado-video { bottom: 22%; left: 5%; right: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .boton { transition: none; }
+}

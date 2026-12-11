@@ -1,0 +1,17 @@
+INSTITUTO EXPRESA | Instalación
+
+1. Descomprime el archivo ZIP.
+2. Sube index.html, galeria.html, estilos.css, recorrido.js y toda la carpeta
+   assets a la misma carpeta de tu hosting. Si primero quieres revisar el
+   sitio en privado, abre index.html desde la carpeta descomprimida en tu equipo.
+3. Para probarlo en línea, abre la dirección de la carpeta donde lo subiste.
+   Por ejemplo, si subes los archivos a public_html/prueba/, abre /prueba/
+   en tu dominio. Para colocarlo en la raíz de tu dominio, sube los archivos
+   a public_html/ o a la raíz web que haya configurado tu proveedor.
+4. Abre Inicio, Productos, Galería y Contactos para verificar el recorrido.
+   Galería carga el video cuando pulsas Reproducir video.
+
+El sitio funciona en un hosting estático sin compilación ni base de datos.
+La composición respeta la pantalla Inicio y la pantalla Galería del archivo XD.
+El contacto y la solicitud del plan de estudios abren WhatsApp al 81 3096 6182
+con mensajes distintos. Puedes editar esos enlaces en index.html.
